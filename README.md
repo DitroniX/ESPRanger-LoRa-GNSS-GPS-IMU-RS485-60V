@@ -348,7 +348,7 @@ This is a worldwide community project and is able to be integrated in so many sy
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
