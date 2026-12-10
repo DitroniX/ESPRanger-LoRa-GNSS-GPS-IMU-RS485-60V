@@ -329,6 +329,12 @@ Code support is available in my existing [GitHub](https://github.com/DitroniX)  
 This is a worldwide community project and is able to be integrated in so many systems.
 
 
+## Purchase
+
+Check the DitroniX website for ESPRanger boards, kit options and compatible accessories. Check the eBay store for current listings.
+
+<p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
+
 ## Updates
 -   26-01-05 - Both variants of ESPRanger, now in stock.
 -   26-01-03 - ESPRanger boards have now shipped to fulfill all Kickstarter Pledges.  Many thanks to all.  
@@ -345,44 +351,25 @@ This is a worldwide community project and is able to be integrated in so many sy
 -   25-09-25 - Preliminary Information
 -   25-09  - Alpha Testing, Schematics and Layout Topology
 
+## Further information
 
-## Purchase
+| Project resources | Community and support |
+| --- | --- |
+| [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/discussions) for questions and feedback |
+| [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/issues) for bug reports and fixes |
+| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
+| [Project wiki](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
-Check the DitroniX website for ESPRanger boards, kit options and compatible accessories. Check the eBay store for current listings.
+[Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
-<p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
+**Dave Williams · Maidstone, UK**
 
-## **Further Information**
-
-Additional information, and other technical details on this project, may be found in the related repository pages.
-
-**Repository Folders**
-
- - **Code** *(Code examples for Arduino  IDE, PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
-
-**Repository Tabs**
-
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
-
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
+Electronics engineer, software developer, R&D support, RF engineering, product certification and testing, and STEM ambassador.
 
 ## STEM
 
 **Supporting [STEM Learning](https://www.stem.org.uk/)**
+
+Life is one long exciting learning curve, help others by setting the seed to knowledge.
+
+<p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
