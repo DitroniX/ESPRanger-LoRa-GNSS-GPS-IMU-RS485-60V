@@ -1,5 +1,13 @@
 ## ESPRanger, LoRa GNSS-GPS IMU RS485 Wide Operating Voltage 5-60V SDK
 
+<!-- ditronix-code-index -->
+## Example index
+
+Read the selected example’s configuration and any companion setup notes before validating or installing it. Check board pins, calibration, network settings and your own credentials before flashing.
+
+This folder currently contains documentation. There are no example source files in this folder.
+<!-- /ditronix-code-index -->
+
 ------------
 
 This folder contains Example Source Code.
@@ -49,4 +57,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
