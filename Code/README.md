@@ -5,11 +5,18 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Arduino](Arduino/) | Arduino sketches (27 entry files). |
-| [Home Assistant](Home%20Assistant/) | Home Assistant or ESPHome examples and configuration. |
-| [PlatformIO](PlatformIO/) | PlatformIO project files and examples (6 entry files). |
+| [Arduino](Arduino/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
+| [PlatformIO](PlatformIO/) | PlatformIO projects with a platformio.ini for target board, libraries, upload and serial settings. |
+
+### Integrations and applications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [Home Assistant](Home%20Assistant/) | Home Assistant and ESPHome configuration or component examples for this board. |
 <!-- /ditronix-code-index -->
 
 ------------

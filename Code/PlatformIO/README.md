@@ -5,14 +5,21 @@
 
 Open the individual example folder containing `platformio.ini`. Read that file for the board, dependencies and serial settings. Build with `pio run`, upload with `pio run -t upload`, and open the monitor with `pio device monitor`. Select the correct port if auto-detection fails.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Bring Up Test WithTX](Bring%20Up%20Test%20WithTX/) | PlatformIO project files and examples. |
-| [E22-900MM22S PingPong](E22-900MM22S%20PingPong/) | PlatformIO project files and examples. |
-| [E22-900MM22S RTTY](E22-900MM22S%20RTTY/) | PlatformIO project files and examples. |
-| [E22-900MM22S TX APRS](E22-900MM22S%20TX%20APRS/) | PlatformIO project files and examples. |
-| [E22-900MM22S TX Carrier Only](E22-900MM22S%20TX%20Carrier%20Only/) | PlatformIO project files and examples. |
-| [E22-900MM22S TX Packet Test](E22-900MM22S%20TX%20Packet%20Test/) | PlatformIO project files and examples. |
+| [Bring Up Test WithTX](Bring%20Up%20Test%20WithTX/) | Check basic board initialization, pin assignments and serial output before testing individual peripherals. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [E22-900MM22S PingPong](E22-900MM22S%20PingPong/) | Test a direct LoRa link between compatible radios. |
+| [E22-900MM22S RTTY](E22-900MM22S%20RTTY/) | Exercise radioteletype transmission with the radio module. |
+| [E22-900MM22S TX APRS](E22-900MM22S%20TX%20APRS/) | Exercise transmission of an APRS test packet. |
+| [E22-900MM22S TX Carrier Only](E22-900MM22S%20TX%20Carrier%20Only/) | Generate an RF carrier for bench testing at the configured frequency. |
+| [E22-900MM22S TX Packet Test](E22-900MM22S%20TX%20Packet%20Test/) | Transmit a LoRa test packet and verify it on a compatible receiver. |
 
 ### Files in this folder
 
