@@ -1,48 +1,70 @@
-## ESPRanger, LoRa GNSS-GPS IMU RS485 Wide Operating Voltage 5-60V SDK
+# ESPRanger datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[ESPRanger documentation](https://ditronix.github.io/projects/espranger/) · [Certification](../Certification/README.md)
+
+## Schematics and system overviews (PDF)
+
+- [DitroniX.net Lora Topology Overview](DitroniX.net%20Lora%20Topology%20Overview.pdf)
+- [DitroniX.net-Lora-Topology-Overview](DitroniX.net-Lora-Topology-Overview.pdf)
+- [ESPRanger ESP32-C6 Production 1.2512.104 Schematic](ESPRanger%20ESP32-C6%20Production%201.2512.104%20Schematic.pdf)
+
+## Datasheets, manuals and reference PDFs
+
+- [AT24C32-64 EEPROM Datasheet](AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [ATGM336 Series Datasheet EN](ATGM336%20Series%20Datasheet%20EN.pdf)
+- [Chipanalog CS48520D Datasheet](Chipanalog%20CS48520D%20Datasheet.pdf)
+- [E22-900M22S UserManual EN v1.4](E22-900M22S_UserManual_EN_v1.4.pdf)
+- [E22-900MM22S Datasheet](E22-900MM22S%20Datasheet.pdf)
+- [ESP32-C6 Mini 1 Datasheet](ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [ESP32-C6 Technical Reference Manual](ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [LSM6DSL AN5040 Application Note](LSM6DSL%20AN5040%20Application%20Note.pdf)
+- [LSM6DSL Datasheet](LSM6DSL%20Datasheet.pdf)
+- [TMP102 Datasheet](TMP102%20Datasheet.pdf)
+- [TMP102AIDRLT Digital Temperature Sensor](TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
+
+## Board graphics and illustrations
+
+- [DitroniX.net Lora Satellite Overview](DitroniX.net%20Lora%20Satellite%20Overview.png)
+- [DitroniX.net Lora Topology Overview](DitroniX.net%20Lora%20Topology%20Overview.png)
+- [ESPRanger - Arduino IDE Board and Port](ESPRanger%20-%20Arduino%20IDE%20Board%20and%20Port.png)
+- [ESPRanger - Arduino IDE Board](ESPRanger%20-%20Arduino%20IDE%20Board.png)
+- [ESPRanger - Features](ESPRanger%20-%20Features.png)
+- [ESPRanger - KickStarter](ESPRanger%20-%20KickStarter.png)
+- [ESPRanger - Overview Connections](ESPRanger%20-%20Overview%20Connections.png)
+- [ESPRanger - Overview Devices](ESPRanger%20-%20Overview%20Devices.png)
+- [ESPRanger - Overview LEDs](ESPRanger%20-%20Overview%20LEDs.png)
+- [ESPRanger - Topology Overview](ESPRanger%20-%20Topology%20Overview.png)
+- [ESPRanger Beta](ESPRanger%20Beta.webp)
+- [ESPRanger ESP32-C6 Production 1.2512.104 Schematic](ESPRanger%20ESP32-C6%20Production%201.2512.104%20Schematic.png)
+- [ESPRanger Hand](ESPRanger%20Hand.jpg)
+- [ESPRanger Pin Matrix](ESPRanger%20Pin%20Matrix.png)
+- [ESPRanger SDK Board](ESPRanger%20SDK%20Board.jpg)
+- [ESPRanger SDK Board](ESPRanger%20SDK%20Board.png)
+- [ESPRanger SDK Boards](ESPRanger%20SDK%20Boards.jpg)
+- [ESPRanger SDK Boards](ESPRanger%20SDK%20Boards.png)
+- [ESPRanger U.FL SDK Board](ESPRanger%20U.FL%20SDK%20Board.jpg)
+- [ESPRanger U.FL SDK Board](ESPRanger%20U.FL%20SDK%20Board.png)
+- [GitHub WiKi](GitHub%20WiKi.png)
+- [IPEX U.FL MHF4 RF Connector](IPEX%20U.FL%20MHF4%20RF%20Connector.jpg)
+- [KickStarter-SupportUs](KickStarter-SupportUs.png)
+- [KickStarter](KickStarter.png)
+- [LoRa DMX](LoRa%20DMX.png)
+- [Serial Port Notifier Added](Serial%20Port%20Notifier%20Added.png)
+- [Serial Port Notifier Removed](Serial%20Port%20Notifier%20Removed.png)
+- [Serial Port Notifier Utility](Serial%20Port%20Notifier%20Utility.png)
+
+## Repository notes
+
+#### ESPRanger, LoRa GNSS-GPS IMU RS485 Wide Operating Voltage 5-60V SDK
 
 ------------
 
 This folder contains applicable datasheets and design information.
 
+---
 
-
-
-## **Further Information**
-
-Additional information, and other technical details on this project, may be found in the related repository pages.
-
-**Repository Folders**
-
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
-
-**Repository Tabs**
-
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
-
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · ESPRanger

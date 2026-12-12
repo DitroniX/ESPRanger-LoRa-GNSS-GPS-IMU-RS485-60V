@@ -1,3 +1,43 @@
+# ESPRanger certification documents
+
+<!-- ditronix-resource-guide -->
+
+Certification and compliance reference documents. Each PDF identifies the equipment and scope it covers.
+
+[ESPRanger documentation](https://ditronix.github.io/projects/espranger/) · [Datasheets and Information](../Datasheets%20and%20Information/README.md)
+
+## Europe (CE)
+
+- [ESP32-C6-MINI-1 CE Certification](ESP32-C6-MINI-1%20CE%20Certification.pdf)
+- [ESP32-C6-MINI-1U CE Certification](ESP32-C6-MINI-1U%20CE%20Certification.pdf)
+
+## United States (FCC)
+
+- [E22-900MM22S FCC](E22-900MM22S%20FCC.pdf)
+- [ESP32-C6-MINI-1 FCC Certification](ESP32-C6-MINI-1%20FCC%20Certification.pdf)
+- [ESP32-C6-MINI-1U FCC Certification](ESP32-C6-MINI-1U%20FCC%20Certification.pdf)
+
+## Canada (IC / ISED)
+
+- [ESP32-C6-MINI-1 IC Certification](ESP32-C6-MINI-1%20IC%20Certification.pdf)
+- [ESP32-C6-MINI-1U IC Certification](ESP32-C6-MINI-1U%20IC%20Certification.pdf)
+
+## Other regional documents
+
+- [ESP32-C6-MINI-1 NCC](ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
+- [ESP32-C6-MINI-1 RCM Certification](ESP32-C6-MINI-1%20RCM%20Certification.pdf)
+- [ESP32-C6-MINI-1 TELEC Certification](ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
+
+## Wireless programme and interoperability records
+
+- [ESP32-C6 modules BQB Certification](ESP32-C6%20modules%20BQB%20Certification.pdf)
+- [ESP32-C6 Thread V1.3 Interoperability Certification](ESP32-C6%20Thread%20V1.3%20Interoperability%20Certification.pdf)
+- [ESP32-C6 Zigbee 3.0 R23 Compliant Platform Certification](ESP32-C6%20Zigbee%203.0%20R23%20Compliant%20Platform%20Certification.pdf)
+- [ESP32-C6-MINI-1 WFA Certification](ESP32-C6-MINI-1%20WFA%20Certification.pdf)
+- [ESP32-C6 Thread 1.4 Certificate](ESP32-C6_Thread_1.4_Certificate.pdf)
+
+## Repository notes
+
 **Certification Documentation - External**
 
 These Certification Documents pertain to the related Manufacturer MCU, covering both Wireless and Bluetooth RF Testing.
@@ -5,43 +45,6 @@ These Certification Documents pertain to the related Manufacturer MCU, covering 
 **LoRa**
 [2ALPH-E22900M22S](https://fcc.report/FCC-ID/2ALPH-E22900M22S)
 
+---
 
-## **Further Information**
-
-Additional information, and other technical details on this project, may be found in the related repository pages.
-
-**Repository Folders**
-
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
-
-**Repository Tabs**
-
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
-
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · ESPRanger
