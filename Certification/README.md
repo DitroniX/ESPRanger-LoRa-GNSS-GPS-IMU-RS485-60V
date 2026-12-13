@@ -34,7 +34,14 @@ These reports cover the named radio modules and the tests identified in each rep
 - [ESP32-C6-MINI-1 RCM Certification](ESP32-C6-MINI-1%20RCM%20Certification.pdf)
 - [ESP32-C6-MINI-1 TELEC Certification](ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
 
-## Wireless programme and interoperability records
+### RF test tools
+
+[RF test tools in Code Docs](https://docs.ditronix.net/code/rf-test-tools/) explains the vendor firmware and reference examples.
+
+- [ESP32-C6 RF test guide](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32c6/development_stage/rf_test_guide/rf_test_guide.html)
+- [LoRa test tools for SX1262](https://docs.ditronix.net/code/rf-test-tools/#lora)
+
+## Wireless programme and interoperability records (includes Bluetooth / BLE)
 
 - [ESP32-C6 modules BQB Certification](ESP32-C6%20modules%20BQB%20Certification.pdf)
 - [ESP32-C6 Thread V1.3 Interoperability Certification](ESP32-C6%20Thread%20V1.3%20Interoperability%20Certification.pdf)
