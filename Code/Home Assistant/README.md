@@ -1,5 +1,7 @@
 ## ESPRanger, LoRa GNSS-GPS IMU RS485 Wide Operating Voltage 5-60V SDK
 
+**ESPHome setup** · This folder contains no device YAML to install. See the [ESPHome examples](https://docs.ditronix.net/projects/home-assistant/) for supported boards.
+
 <!-- ditronix-code-index -->
 ## Example index
 
