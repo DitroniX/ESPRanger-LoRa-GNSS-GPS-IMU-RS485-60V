@@ -40,6 +40,7 @@ These reports cover the named radio modules and the tests identified in each rep
 
 - [ESP32-C6 RF test guide](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32c6/development_stage/rf_test_guide/rf_test_guide.html)
 - [LoRa test tools for SX1262](https://docs.ditronix.net/code/rf-test-tools/#lora)
+- [GNSS receiver checks for ATGM336H-5NR32](https://docs.ditronix.net/code/rf-test-tools/#gnss) covers NMEA output and position fixes on ESPRanger.
 
 ## Wireless programme and interoperability records (includes Bluetooth / BLE)
 
