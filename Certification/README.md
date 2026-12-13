@@ -8,6 +8,8 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 
 ## Europe (CE)
 
+**United Kingdom.** Great Britain recognises CE marking for products covered by the applicable regulations. In Northern Ireland, CE marking applies under the relevant rules, with UKNI added where a UK conformity assessment body carries out a required third-party assessment. See [UK government guidance for Great Britain](https://www.gov.uk/guidance/placing-ukca-or-ce-marked-products-on-the-market-in-great-britain) and [Northern Ireland radio equipment guidance](https://www.gov.uk/government/publications/radio-equipment-regulations-2017/radio-equipment-regulations-2017-northern-ireland).
+
 - [ESP32-C6-MINI-1 CE Certification](ESP32-C6-MINI-1%20CE%20Certification.pdf)
 - [ESP32-C6-MINI-1U CE Certification](ESP32-C6-MINI-1U%20CE%20Certification.pdf)
 
@@ -35,6 +37,14 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 - [ESP32-C6 Zigbee 3.0 R23 Compliant Platform Certification](ESP32-C6%20Zigbee%203.0%20R23%20Compliant%20Platform%20Certification.pdf)
 - [ESP32-C6-MINI-1 WFA Certification](ESP32-C6-MINI-1%20WFA%20Certification.pdf)
 - [ESP32-C6 Thread 1.4 Certificate](ESP32-C6_Thread_1.4_Certificate.pdf)
+
+## Product certification
+
+### Safety
+
+Before placing a board or finished product on the market, check the safety requirements for the country or market where it will be sold. If safety assessment or approval is required, include the applicable test reports, declaration of conformity and any required approvals in the product certification records for that board or finished product.
+
+Use radio and module test reports as supporting evidence within their stated scope. Electrical and other product safety requirements must be assessed for the product as supplied. See the [UK radio equipment guidance](https://www.gov.uk/government/publications/radio-equipment-regulations-2017/radio-equipment-regulations-2017-great-britain) and the [EU Radio Equipment Directive, Article 3](https://eur-lex.europa.eu/eli/dir/2014/53/oj).
 
 ## Repository notes
 
