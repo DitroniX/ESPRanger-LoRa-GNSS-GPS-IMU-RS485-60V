@@ -52,6 +52,14 @@ These reports cover the named radio modules and the tests identified in each rep
 
 ## Product certification
 
+### Product declarations of conformity
+
+- [ESPRanger Standard declaration of conformity (2025)](https://docs.ditronix.net/declarations-of-conformity/ESPRanger%20Standard%20DoC%202025.pdf)
+- [ESPRanger U.FL declaration of conformity (2025)](https://docs.ditronix.net/declarations-of-conformity/ESPRanger%20U.FL%20DoC%202025.pdf)
+
+See the [Compliance index](https://docs.ditronix.net/compliance/) for related records.
+
+
 ### Safety
 
 Before placing a board or finished product on the market, check the safety requirements for the country or market where it will be sold. If safety assessment or approval is required, include the applicable test reports, declaration of conformity and any required approvals in the product certification records for that board or finished product.
