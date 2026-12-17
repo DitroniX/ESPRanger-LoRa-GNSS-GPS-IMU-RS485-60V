@@ -375,3 +375,17 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
+
+<!-- codex-root-tree -->
+## Firmware and code tree
+
+```text
+Code/
+├── Arduino/
+├── Home Assistant/
+├── PlatformIO/
+```
+
+See `Code/` for the complete firmware and example sources.
+<!-- /codex-root-tree -->
+
