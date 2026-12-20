@@ -78,3 +78,6 @@ Code/
 ├── PlatformIO/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/Board-Devices-and-Functions)
