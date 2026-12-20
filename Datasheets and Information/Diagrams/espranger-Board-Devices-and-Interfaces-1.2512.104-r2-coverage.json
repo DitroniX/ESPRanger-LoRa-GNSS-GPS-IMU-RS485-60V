@@ -207,7 +207,7 @@
       "sheets": [
         1
       ],
-      "block": "I²C devices",
+      "block": "Serial interfaces and programming",
       "coverage": "Named device card",
       "nets": [
         "+3V3",

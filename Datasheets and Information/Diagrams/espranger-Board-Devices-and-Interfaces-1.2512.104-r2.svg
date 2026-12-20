@@ -18,24 +18,19 @@
 <text x="94" y="352" font-size="19" font-weight="400" fill="#596579">Board temperature sensor</text>
 </g>
 <rect x="80" y="367" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
-<g data-device="U7" data-box="80,367,660,59">
-<text x="94" y="391" font-size="23" font-weight="700" fill="#241B41">P24C64C · U7</text>
-<text x="94" y="418" font-size="19" font-weight="400" fill="#596579">Non-volatile parameter storage · GNSS I²C only</text>
+<g data-device="U9" data-box="80,367,660,59">
+<text x="94" y="391" font-size="23" font-weight="700" fill="#241B41">LSM6DSL · U9</text>
+<text x="94" y="418" font-size="19" font-weight="400" fill="#596579">Accelerometer + gyroscope</text>
 </g>
 <rect x="80" y="433" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
-<g data-device="U9" data-box="80,433,660,59">
-<text x="94" y="457" font-size="23" font-weight="700" fill="#241B41">LSM6DSL · U9</text>
-<text x="94" y="484" font-size="19" font-weight="400" fill="#596579">Accelerometer + gyroscope</text>
+<g data-device="U6" data-box="80,433,660,59">
+<text x="94" y="457" font-size="23" font-weight="700" fill="#241B41">P24C64C · U6</text>
+<text x="94" y="484" font-size="19" font-weight="400" fill="#596579">Non-volatile parameter storage</text>
 </g>
 <rect x="80" y="499" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
-<g data-device="U6" data-box="80,499,660,59">
-<text x="94" y="523" font-size="23" font-weight="700" fill="#241B41">P24C64C · U6</text>
-<text x="94" y="550" font-size="19" font-weight="400" fill="#596579">Non-volatile parameter storage</text>
-</g>
-<rect x="80" y="565" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
-<g data-device="U12" data-box="80,565,660,59">
-<text x="94" y="589" font-size="23" font-weight="700" fill="#241B41">TLA2024 · U12</text>
-<text x="94" y="616" font-size="19" font-weight="400" fill="#596579">12-bit analogue input conversion</text>
+<g data-device="U12" data-box="80,499,660,59">
+<text x="94" y="523" font-size="23" font-weight="700" fill="#241B41">TLA2024 · U12</text>
+<text x="94" y="550" font-size="19" font-weight="400" fill="#596579">12-bit analogue input conversion</text>
 </g>
 <text x="84" y="811" font-size="20" font-weight="500" fill="#596579">14 supporting parts / connectors in coverage detail</text>
 <rect x="850" y="210" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#684B91"/>
@@ -107,24 +102,29 @@
 <text x="1674" y="1098" font-size="19" font-weight="400" fill="#596579">USB line ESD protection</text>
 </g>
 <rect x="1660" y="1113" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
-<g data-device="U15" data-box="1660,1113,660,59">
-<text x="1674" y="1137" font-size="23" font-weight="700" fill="#241B41">CH343P · U15</text>
-<text x="1674" y="1164" font-size="19" font-weight="400" fill="#596579">USB to UART programming / console</text>
+<g data-device="U7" data-box="1660,1113,660,59">
+<text x="1674" y="1137" font-size="23" font-weight="700" fill="#241B41">P24C64C · U7</text>
+<text x="1674" y="1164" font-size="19" font-weight="400" fill="#596579">Non-volatile parameter storage · GNSS I²C only</text>
 </g>
 <rect x="1660" y="1179" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
-<g data-device="U10" data-box="1660,1179,660,59">
-<text x="1674" y="1203" font-size="23" font-weight="700" fill="#241B41">CS48520AD · U10</text>
-<text x="1674" y="1230" font-size="19" font-weight="400" fill="#596579">UART to differential RS485 bus</text>
+<g data-device="U15" data-box="1660,1179,660,59">
+<text x="1674" y="1203" font-size="23" font-weight="700" fill="#241B41">CH343P · U15</text>
+<text x="1674" y="1230" font-size="19" font-weight="400" fill="#596579">USB to UART programming / console</text>
 </g>
 <rect x="1660" y="1245" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
-<g data-device="U5" data-box="1660,1245,660,59">
-<text x="1674" y="1269" font-size="23" font-weight="700" fill="#241B41">ATGM336H-5N · U5</text>
-<text x="1674" y="1296" font-size="19" font-weight="400" fill="#596579">GNSS receiver · UART / PPS · GNSS I²C only</text>
+<g data-device="U10" data-box="1660,1245,660,59">
+<text x="1674" y="1269" font-size="23" font-weight="700" fill="#241B41">CS48520AD · U10</text>
+<text x="1674" y="1296" font-size="19" font-weight="400" fill="#596579">UART to differential RS485 bus</text>
 </g>
 <rect x="1660" y="1311" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
-<g data-device="U8" data-box="1660,1311,660,59">
-<text x="1674" y="1335" font-size="23" font-weight="700" fill="#241B41">TS5A23159 · U8</text>
-<text x="1674" y="1362" font-size="19" font-weight="400" fill="#596579">UART route selection</text>
+<g data-device="U5" data-box="1660,1311,660,59">
+<text x="1674" y="1335" font-size="23" font-weight="700" fill="#241B41">ATGM336H-5N · U5</text>
+<text x="1674" y="1362" font-size="19" font-weight="400" fill="#596579">GNSS receiver · UART / PPS · GNSS I²C only</text>
+</g>
+<rect x="1660" y="1377" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U8" data-box="1660,1377,660,59">
+<text x="1674" y="1401" font-size="23" font-weight="700" fill="#241B41">TS5A23159 · U8</text>
+<text x="1674" y="1428" font-size="19" font-weight="400" fill="#596579">UART route selection</text>
 </g>
 <text x="1664" y="1491" font-size="20" font-weight="500" fill="#596579">19 supporting parts / connectors in coverage detail</text>
 <rect x="60" y="1550" width="2280" height="95" rx="14" fill="#EBEEF6" stroke="none"/>

@@ -12,7 +12,7 @@ Reference,Device,Sheet,Diagram block,Coverage
 "C40","100n 10V","1","Supporting circuitry and interconnect","Grouped supporting circuit / interconnect; exact part retained in coverage table"
 "C42","22u 10V","1","Supporting circuitry and interconnect","Grouped supporting circuit / interconnect; exact part retained in coverage table"
 "C45","100n 10V","1","Supporting circuitry and interconnect","Grouped supporting circuit / interconnect; exact part retained in coverage table"
-"U7","P24C64C","1","I²C devices","Named device card"
+"U7","P24C64C","1","Serial interfaces and programming","Named device card"
 "C18","100n 10V","1","Supporting circuitry and interconnect","Grouped supporting circuit / interconnect; exact part retained in coverage table"
 "U3","ESP32-C6 U.FL","1","Controller and host","Named device card"
 "U13","SSP9481","1","Supply and power distribution","Named device card"
