@@ -30,7 +30,7 @@ These reports cover the named radio modules and the tests identified in each rep
 
 ### Other regional documents
 
-- [ESP32-C6-MINI-1 NCC](ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
+- [ESP32-C6-MINI-1 NCC](ESP32-C6-MINI-1%20NCC.pdf)
 - [ESP32-C6-MINI-1 RCM Certification](ESP32-C6-MINI-1%20RCM%20Certification.pdf)
 - [ESP32-C6-MINI-1 TELEC Certification](ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
 
