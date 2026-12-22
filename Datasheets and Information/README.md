@@ -1,16 +1,25 @@
 # ESPRanger datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 1.2512.104 | [Colour](ESPRanger%20ESP32-C6%20Production%201.2512.104%20Schematic.pdf) | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
 
 [ESPRanger documentation](https://ditronix.github.io/projects/espranger/) · [Certification](../Certification/README.md)
 
-## Schematics and system overviews (PDF)
+## System overviews (PDF)
 
 - [DitroniX.net Lora Topology Overview](DitroniX.net%20Lora%20Topology%20Overview.pdf)
 - [DitroniX.net-Lora-Topology-Overview](DitroniX.net-Lora-Topology-Overview.pdf)
-- [ESPRanger ESP32-C6 Production 1.2512.104 Schematic](ESPRanger%20ESP32-C6%20Production%201.2512.104%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
 
@@ -39,7 +48,6 @@ Hardware reference files, component documents and design graphics available in t
 - [ESPRanger - Overview LEDs](ESPRanger%20-%20Overview%20LEDs.png)
 - [ESPRanger - Topology Overview](ESPRanger%20-%20Topology%20Overview.png)
 - [ESPRanger Beta](ESPRanger%20Beta.webp)
-- [ESPRanger ESP32-C6 Production 1.2512.104 Schematic](ESPRanger%20ESP32-C6%20Production%201.2512.104%20Schematic.png)
 - [ESPRanger Hand](ESPRanger%20Hand.jpg)
 - [ESPRanger Pin Matrix](ESPRanger%20Pin%20Matrix.png)
 - [ESPRanger SDK Board](ESPRanger%20SDK%20Board.jpg)
