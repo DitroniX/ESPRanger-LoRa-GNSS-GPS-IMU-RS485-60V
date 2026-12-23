@@ -2,7 +2,11 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/espranger/)
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/espranger/) · [Code docs](https://docs.ditronix.net/code/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/) · [FAQ](https://docs.ditronix.net/projects/espranger/FAQ) · [Board devices](https://docs.ditronix.net/projects/espranger/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/discussions)
+<!-- /ditronix-guide-links -->
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/README.md#updates)
 
@@ -388,4 +392,3 @@ Code/
 
 See `Code/` for the complete firmware and example sources.
 <!-- /codex-root-tree -->
-
