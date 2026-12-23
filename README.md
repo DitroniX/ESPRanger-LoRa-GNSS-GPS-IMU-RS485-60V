@@ -1,12 +1,30 @@
-## ESPRanger, LoRa GNSS-GPS IMU RS485 Wide Operating Voltage 5-60V SDK
+# ESPRanger, LoRa GNSS-GPS IMU RS485 Wide Operating Voltage 5-60V SDK
 
-**Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
+<!-- ditronix-project-overview -->
+ESPRanger combines ESP32-C6, LoRa, GNSS and motion sensing in a compact board for tracking, telemetry and remote sensor projects.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/espranger/) · [Code docs](https://docs.ditronix.net/code/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/) · [FAQ](https://docs.ditronix.net/projects/espranger/FAQ) · [Board devices](https://docs.ditronix.net/projects/espranger/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/espranger/Updates) · [Discussions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Processor | Espressif ESP32-C6. |
+| Radio | SX1262 LoRa module; select the appropriate regional configuration. |
+| Position and motion | GNSS location and IMU motion sensing. |
+| Interfaces | RS-485 and expansion connections. |
+| Power and format | 5–60 V DC input in a Pi Zero-sized board. |
+<!-- /ditronix-project-at-a-glance -->
+
+**Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
+
+
 
 
 ## What is the ESPRanger?
