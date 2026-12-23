@@ -7,7 +7,7 @@ Use this folder to explore the code and firmware for **ESPRanger**. The availabl
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/espranger/) · [FAQ](https://docs.ditronix.net/projects/espranger/FAQ) · [Board devices](https://docs.ditronix.net/projects/espranger/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/discussions)
+[Project overview](https://docs.ditronix.net/projects/espranger/) · [FAQ](https://docs.ditronix.net/projects/espranger/FAQ) · [Board devices](https://docs.ditronix.net/projects/espranger/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/espranger/Updates) · [Discussions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/discussions)
 <!-- /ditronix-guide-links -->
 
 <!-- ditronix-code-index -->
